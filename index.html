@@ -3,29 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mert Efe Kurt | Backend & Data Automation Developer</title>
-    <meta name="description" content="Mert Efe Kurt builds Python, SQL and backend automation tools for data-heavy workflows, operational clarity and maintainable systems.">
+    <title>Mert Efe Kurt — Local-first tools for trustworthy AI</title>
+    <meta name="description" content="Mert Efe Kurt is a software developer in Istanbul building local-first, deterministic tools for LLM evaluation, agent reliability, and RAG quality — CI-friendly Python tooling with no external dependencies.">
     <meta name="author" content="Mert Efe Kurt">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://mertefekurt.me/">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://mertefekurt.me/">
-    <meta property="og:title" content="Mert Efe Kurt | Backend & Data Automation Developer">
-    <meta property="og:description" content="Python, SQL and backend automation for data-heavy workflows and maintainable systems.">
+    <meta property="og:title" content="Mert Efe Kurt — Local-first tools for trustworthy AI">
+    <meta property="og:description" content="Deterministic, CI-friendly Python tooling for LLM evaluation, agent reliability, and RAG quality.">
     <meta property="og:image" content="https://mertefekurt.me/img/photo.jpg">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Mert Efe Kurt | Backend & Data Automation Developer">
-    <meta name="twitter:description" content="Python, SQL and backend automation for data-heavy workflows and maintainable systems.">
+    <meta name="twitter:title" content="Mert Efe Kurt — Local-first tools for trustworthy AI">
+    <meta name="twitter:description" content="Deterministic, CI-friendly Python tooling for LLM evaluation, agent reliability, and RAG quality.">
     <meta name="twitter:image" content="https://mertefekurt.me/img/photo.jpg">
-    <meta name="theme-color" content="#0a0c10">
+    <meta name="theme-color" content="#0b0d10">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="preload" href="fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="img/projects/link-rot-scanner.png" as="image">
     <link rel="stylesheet" href="css/style.css">
     <script>
         document.documentElement.dataset.theme =
             localStorage.getItem("portfolio-theme") ||
             (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Mert Efe Kurt",
+        "url": "https://mertefekurt.me/",
+        "image": "https://mertefekurt.me/img/photo.jpg",
+        "jobTitle": "Software Developer",
+        "address": { "@type": "PostalAddress", "addressLocality": "Istanbul", "addressCountry": "TR" },
+        "email": "mailto:mertk.mek@gmail.com",
+        "sameAs": [
+            "https://github.com/mertefekurt",
+            "https://www.linkedin.com/in/mertefekurt"
+        ],
+        "knowsAbout": ["LLM evaluation", "Agent reliability", "RAG quality", "Python", "SQL", "Developer tooling"]
+    }
     </script>
 </head>
 <body>
@@ -33,23 +49,23 @@
 
     <header class="site-header" data-header>
         <nav class="nav shell" aria-label="Primary navigation">
-            <a class="wordmark" href="#home" aria-label="Mert Efe Kurt home">
-                <strong>Mert Efe Kurt</strong>
-                <span>Software developer</span>
+            <a class="wordmark" href="#top" aria-label="Mert Efe Kurt — home">
+                <span class="wordmark-prompt" aria-hidden="true">~/</span>mertefekurt<span class="wordmark-cursor" aria-hidden="true"></span>
             </a>
 
             <div class="nav-actions">
-                <div class="nav-links" data-nav-links>
-                    <a href="#about">Profile</a>
+                <div class="nav-links" id="nav-links" data-nav-links>
+                    <a href="#work">Work</a>
+                    <a href="#approach">Approach</a>
                     <a href="#stack">Stack</a>
-                    <a href="#projects">Work</a>
                     <a href="#experience">Experience</a>
                     <a href="#contact">Contact</a>
                 </div>
-                <button class="theme-toggle" type="button" aria-label="Change color theme" data-theme-toggle>
-                    <span aria-hidden="true">◐</span>
+                <button class="theme-toggle" type="button" aria-label="Toggle color theme" data-theme-toggle>
+                    <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
                 </button>
-                <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" data-nav-toggle>
+                <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links" data-nav-toggle>
                     <span></span>
                     <span></span>
                 </button>
@@ -58,247 +74,310 @@
     </header>
 
     <main id="main">
-        <section id="home" class="hero shell">
+        <section id="top" class="hero shell">
             <div class="hero-copy" data-reveal>
-                <p class="eyebrow">Python, SQL and backend automation</p>
-                <h1>Python-built <span>reliable backends.</span></h1>
-                <p class="hero-lead">I build backend services, automation and developer tools that turn operational complexity into maintainable software.</p>
+                <p class="hero-eyebrow"><span class="status-dot" aria-hidden="true"></span>Software developer · Istanbul</p>
+                <h1>Local-first tools that make AI systems easier to <em>evaluate, inspect, and&nbsp;trust</em>.</h1>
+                <p class="hero-lead">I'm Mert Efe Kurt. I build deterministic, CI-friendly Python tooling for LLM evaluation, agent reliability, and RAG quality — checks that run where your data lives and fail loudly when something regresses.</p>
                 <div class="hero-actions">
-                    <a class="button button-primary" href="mailto:mertk.mek@gmail.com">Start a conversation <span aria-hidden="true">↗</span></a>
-                    <a class="text-action" href="https://github.com/mertefekurt" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+                    <a class="button button-primary" href="#work">See the work<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10m0 0 4-4m-4 4-4-4"/></svg></a>
+                    <a class="button button-ghost" href="https://github.com/mertefekurt" target="_blank" rel="noopener noreferrer">GitHub<svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11 5m0 0H5.8M11 5v5.2"/></svg></a>
                 </div>
             </div>
 
             <div class="hero-visual" data-reveal>
-                <figure class="system-figure">
-                    <a class="system-frame" href="https://github.com/mertefekurt/link-rot-scanner" target="_blank" rel="noopener noreferrer" aria-label="Open link-rot-scanner on GitHub">
-                        <img src="img/projects/link-rot-scanner.png" alt="Python source code from link-rot-scanner" width="1600" height="1021">
-                    </a>
-                    <figcaption>
-                        <span>Recent build</span>
-                        <strong>Documentation tooling that checks files, anchors and external URLs.</strong>
+                <figure class="terminal terminal-hero" role="img" aria-label="Terminal output of eval-delta detecting a regression in the Turkish language slice of an LLM evaluation run">
+                    <figcaption class="terminal-bar">
+                        <span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                        <span class="terminal-title">eval-delta — regression gate</span>
                     </figcaption>
+<pre class="terminal-body" aria-hidden="true"><code><span class="t-prompt">$</span> <span class="t-cmd">eval-delta</span> baseline.jsonl candidate.jsonl <span class="t-flag">--slice</span> metadata.language
+
+<span class="t-dim">pairs matched</span>      412 / 412
+<span class="t-dim">overall Δ</span>          <span class="t-ok">+0.021</span>   95% CI [+0.008, +0.034]
+<span class="t-dim">├─</span> language=en     <span class="t-ok">+0.034</span>   <span class="t-ok">ok</span>
+<span class="t-dim">├─</span> language=de     <span class="t-ok">+0.012</span>   <span class="t-ok">ok</span>
+<span class="t-dim">└─</span> language=tr     <span class="t-bad">−0.041</span>   <span class="t-bad">regression</span> <span class="t-dim">· CI entirely below zero</span>
+
+<span class="t-dim">report</span>             eval-report.md
+<span class="t-bad">exit 1</span> <span class="t-dim">· the average looked fine. the Turkish slice didn't.</span></code></pre>
                 </figure>
-                <div class="hero-signature" aria-label="Professional profile">
-                    <div>
-                        <span>Role</span>
-                        <strong>Software Developer</strong>
+            </div>
+        </section>
+
+        <section class="focus shell" aria-label="Focus areas" data-reveal>
+            <ol class="focus-list">
+                <li><span aria-hidden="true">01</span>LLM evaluation</li>
+                <li><span aria-hidden="true">02</span>Agent reliability</li>
+                <li><span aria-hidden="true">03</span>RAG quality</li>
+                <li><span aria-hidden="true">04</span>Developer tooling</li>
+            </ol>
+        </section>
+
+        <section id="work" class="work shell section">
+            <div class="section-heading" data-reveal>
+                <p class="section-label">Selected work</p>
+                <h2>Four tools, one belief: <br><em>deterministic beats plausible.</em></h2>
+                <p class="section-sub">Each one runs locally, needs no API keys, and returns exit codes a CI pipeline can act on. Python standard library at runtime — nothing to break at 2 a.m.</p>
+            </div>
+
+            <div class="project-grid">
+                <article class="project" data-reveal>
+                    <figure class="terminal" role="img" aria-label="Terminal output of eval-delta comparing two evaluation runs by slice">
+                        <figcaption class="terminal-bar">
+                            <span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                            <span class="terminal-title">eval-delta</span>
+                        </figcaption>
+<pre class="terminal-body" aria-hidden="true"><code><span class="t-prompt">$</span> <span class="t-cmd">eval-delta</span> base.jsonl cand.jsonl <span class="t-flag">--gate</span> 0.02
+
+<span class="t-dim">slice</span> tier=free      <span class="t-ok">+0.018</span>  <span class="t-dim">31W / 12T / 9L</span>
+<span class="t-dim">slice</span> tier=pro       <span class="t-bad">−0.052</span>  <span class="t-dim">8W / 5T / 27L</span>
+
+<span class="t-bad">✗ regression</span> <span class="t-dim">in</span> tier=pro <span class="t-dim">· exit 1</span></code></pre>
+                    </figure>
+                    <div class="project-body">
+                        <div class="project-head">
+                            <span class="project-index" aria-hidden="true">01</span>
+                            <h3><a href="https://github.com/mertefekurt/eval-delta" target="_blank" rel="noopener noreferrer">eval-delta<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11 5m0 0H5.8M11 5v5.2"/></svg></a></h3>
+                        </div>
+                        <p class="project-tagline">Finds the regressions your averages are hiding.</p>
+                        <p>Pairs baseline and candidate evaluation records by ID, then slices the deltas by any metadata field — language, tier, topic. Seeded bootstrap confidence intervals decide what counts as a real regression, and the gate fails the build when one shows up.</p>
+                        <ul class="project-tags" aria-label="Technologies">
+                            <li>Python · stdlib only</li>
+                            <li>Bootstrap CIs</li>
+                            <li>JSON / Markdown reports</li>
+                        </ul>
                     </div>
-                    <div>
-                        <span>Focus</span>
-                        <strong>Backend and data automation</strong>
+                </article>
+
+                <article class="project" data-reveal>
+                    <figure class="terminal" role="img" aria-label="Terminal output of agent-trace-lint reporting protocol, safety and reliability findings in an agent trace">
+                        <figcaption class="terminal-bar">
+                            <span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                            <span class="terminal-title">agent-trace-lint</span>
+                        </figcaption>
+<pre class="terminal-body" aria-hidden="true"><code><span class="t-prompt">$</span> <span class="t-cmd">agent-trace-lint</span> traces/session-042.jsonl
+
+<span class="t-bad">ERROR</span>  orphan-result       <span class="t-dim">call_9f31 has no tool call</span>
+<span class="t-warn">WARN</span>   secret-in-args      <span class="t-dim">AWS key pattern in write_file</span>
+<span class="t-warn">WARN</span>   repeated-call-loop  <span class="t-dim">search_docs ×11, same args</span>
+
+<span class="t-dim">3 findings · sarif written ·</span> <span class="t-bad">exit 1</span></code></pre>
+                    </figure>
+                    <div class="project-body">
+                        <div class="project-head">
+                            <span class="project-index" aria-hidden="true">02</span>
+                            <h3><a href="https://github.com/mertefekurt/agent-trace-lint" target="_blank" rel="noopener noreferrer">agent-trace-lint<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11 5m0 0H5.8M11 5v5.2"/></svg></a></h3>
+                        </div>
+                        <p class="project-tagline">Static analysis for agent tool-call traces.</p>
+                        <p>Inspects recorded agent conversations for protocol violations, malformed arguments, leaked secrets, risky shell commands, call loops, and blown latency budgets — before they surface as production incidents. Every rule is deterministic and explainable.</p>
+                        <ul class="project-tags" aria-label="Technologies">
+                            <li>Python · stdlib only</li>
+                            <li>SARIF output</li>
+                            <li>Typed rule engine</li>
+                        </ul>
                     </div>
+                </article>
+
+                <article class="project" data-reveal>
+                    <figure class="terminal" role="img" aria-label="Terminal output of rag-citecheck flagging an uncited claim and a low-support citation">
+                        <figcaption class="terminal-bar">
+                            <span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                            <span class="terminal-title">rag-citecheck</span>
+                        </figcaption>
+<pre class="terminal-body" aria-hidden="true"><code><span class="t-prompt">$</span> <span class="t-cmd">rag-citecheck</span> answers.jsonl <span class="t-flag">--min-support</span> 0.6
+
+<span class="t-warn">claim 3</span>  uncited      <span class="t-dim">"Refunds take 5 business days."</span>
+<span class="t-bad">claim 5</span>  support 0.42 <span class="t-dim">&lt; 0.60 · cited [policy-12]</span>
+<span class="t-ok">quotes</span>   6/6 verified <span class="t-dim">in source chunks</span>
+
+<span class="t-dim">2 failures ·</span> <span class="t-bad">exit 1</span></code></pre>
+                    </figure>
+                    <div class="project-body">
+                        <div class="project-head">
+                            <span class="project-index" aria-hidden="true">03</span>
+                            <h3><a href="https://github.com/mertefekurt/rag-citecheck" target="_blank" rel="noopener noreferrer">rag-citecheck<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11 5m0 0H5.8M11 5v5.2"/></svg></a></h3>
+                        </div>
+                        <p class="project-tagline">Do the citations actually support the claims?</p>
+                        <p>Splits RAG answers into claims, resolves their inline citations, and scores each claim against the chunks it cites using explainable content-token recall. Uncited claims, invalid references, and fabricated quotes all get flagged — no model calls, no network.</p>
+                        <ul class="project-tags" aria-label="Technologies">
+                            <li>Python · stdlib only</li>
+                            <li>Support scoring</li>
+                            <li>SARIF / JSON reports</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="project" data-reveal>
+                    <figure class="terminal" role="img" aria-label="Terminal output of mcp-probe running contract tests against an MCP server, with one latency failure">
+                        <figcaption class="terminal-bar">
+                            <span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                            <span class="terminal-title">mcp-probe</span>
+                        </figcaption>
+<pre class="terminal-body" aria-hidden="true"><code><span class="t-prompt">$</span> <span class="t-cmd">mcp-probe</span> run scenarios/files-server.json
+
+<span class="t-ok">✓</span> initialize   <span class="t-dim">handshake ok</span>            <span class="t-dim">41 ms</span>
+<span class="t-ok">✓</span> tools/list   <span class="t-dim">6 schemas valid</span>         <span class="t-dim">12 ms</span>
+<span class="t-ok">✓</span> read_file    <span class="t-dim">equals · exists</span>         <span class="t-dim">88 ms</span>
+<span class="t-bad">✗</span> search       <span class="t-dim">512 ms &gt; 300 ms budget</span>
+
+<span class="t-dim">3 passed · 1 failed · junit.xml written ·</span> <span class="t-bad">exit 1</span></code></pre>
+                    </figure>
+                    <div class="project-body">
+                        <div class="project-head">
+                            <span class="project-index" aria-hidden="true">04</span>
+                            <h3><a href="https://github.com/mertefekurt/mcp-probe" target="_blank" rel="noopener noreferrer">mcp-probe<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11 5m0 0H5.8M11 5v5.2"/></svg></a></h3>
+                        </div>
+                        <p class="project-tagline">Contract tests for MCP servers.</p>
+                        <p>Define expected tool behavior in a JSON scenario; mcp-probe spawns the stdio server, validates the handshake and advertised schemas, runs assertion-based tool calls with latency budgets, and reports in terminal, JSON, or JUnit — ready for any CI pipeline.</p>
+                        <ul class="project-tags" aria-label="Technologies">
+                            <li>Python 3.11+</li>
+                            <li>JSON-RPC / stdio</li>
+                            <li>JUnit reports</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+
+            <div class="more-work" data-reveal>
+                <p class="more-work-label">Also on GitHub</p>
+                <div class="more-work-grid">
+                    <a class="more-card" href="https://github.com/mertefekurt/link-rot-scanner" target="_blank" rel="noopener noreferrer">
+                        <h3>link-rot-scanner<svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11 5m0 0H5.8M11 5v5.2"/></svg></h3>
+                        <p>Audits Markdown links, anchors, and external URLs across documentation-heavy repos. Concurrent checks, CI-friendly exit codes.</p>
+                    </a>
+                    <a class="more-card" href="https://github.com/mertefekurt/log-latency-profiler" target="_blank" rel="noopener noreferrer">
+                        <h3>log-latency-profiler<svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11 5m0 0H5.8M11 5v5.2"/></svg></h3>
+                        <p>Groups JSONL logs by trace, surfaces slow requests, and exports incident evidence — without shipping data to a SaaS.</p>
+                    </a>
+                    <a class="more-card" href="https://github.com/mertefekurt/FAPI" target="_blank" rel="noopener noreferrer">
+                        <h3>FAPI<svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11 5m0 0H5.8M11 5v5.2"/></svg></h3>
+                        <p>A compact FastAPI backend with JWT auth, role management, and clear validation boundaries. SQLAlchemy underneath.</p>
+                    </a>
                 </div>
             </div>
         </section>
 
-        <section class="technology-rail shell" aria-label="Core technologies">
-            <p>Core technologies</p>
-            <div class="technology-list">
-                <div><img src="img/icons/python.svg" alt="" width="30" height="30"><span>Python</span></div>
-                <div><img src="img/icons/postgresql.svg" alt="" width="30" height="30"><span>PostgreSQL</span></div>
-                <div><img src="img/icons/fastapi.svg" alt="" width="30" height="30"><span>FastAPI</span></div>
-                <div><img src="img/icons/docker.svg" alt="" width="30" height="30"><span>Docker</span></div>
+        <section id="approach" class="approach shell section">
+            <div class="section-heading" data-reveal>
+                <p class="section-label">Approach</p>
+                <h2>AI output is probabilistic. <br><em>The checks around it shouldn't be.</em></h2>
+                <p class="section-sub">Four constraints I hold every tool to — they're what make the results worth trusting.</p>
             </div>
-        </section>
-
-        <section id="about" class="about shell section">
-            <div class="about-statement" data-reveal>
-                <h2>Software should reduce friction, not move it somewhere else.</h2>
-            </div>
-            <div class="about-copy" data-reveal>
-                <p>I approach backend and data work with a practical mindset: understand the real workflow, remove repeated effort, expose failures clearly and leave the code easier to operate.</p>
-                <p>My recent work covers database programming, query performance, Python automation, ETL-style data movement and focused developer tools. I value readable systems over unnecessary complexity.</p>
-                <dl class="profile-facts">
-                    <div>
-                        <dt>Primary focus</dt>
-                        <dd>Python and SQL</dd>
-                    </div>
-                    <div>
-                        <dt>Working style</dt>
-                        <dd>Clear, measured, maintainable</dd>
-                    </div>
-                    <div>
-                        <dt>Location</dt>
-                        <dd>Istanbul, Turkey</dd>
-                    </div>
-                </dl>
+            <div class="principles" data-reveal>
+                <article class="principle">
+                    <span class="principle-index" aria-hidden="true">01</span>
+                    <h3>Local-first</h3>
+                    <p>No API keys, no network calls, no data leaving the machine. Evaluation data is often the most sensitive thing a team owns — tools should come to it, not the other way around.</p>
+                </article>
+                <article class="principle">
+                    <span class="principle-index" aria-hidden="true">02</span>
+                    <h3>Deterministic</h3>
+                    <p>Same input, same output, same exit code — every run. Seeded resampling, explainable scoring, and no "the linter felt different today." If a check can't explain itself, it doesn't ship.</p>
+                </article>
+                <article class="principle">
+                    <span class="principle-index" aria-hidden="true">03</span>
+                    <h3>CI-native</h3>
+                    <p>Exit codes that gate merges. SARIF for code scanning, JUnit for test dashboards, JSON for everything else. A report nobody reads is decoration; a failing pipeline gets fixed.</p>
+                </article>
+                <article class="principle">
+                    <span class="principle-index" aria-hidden="true">04</span>
+                    <h3>Zero lock-in</h3>
+                    <p>Python standard library at runtime, minimal dependencies elsewhere. Fewer things to install, fewer things to patch, and nothing that quietly breaks when an SDK bumps a major version.</p>
+                </article>
             </div>
         </section>
 
         <section id="stack" class="stack shell section">
             <div class="section-heading" data-reveal>
-                <h2>Technical range</h2>
-                <p>A focused stack for backend development, automation, data analysis and repeatable delivery.</p>
+                <p class="section-label">Stack</p>
+                <h2>Boring where it should be, <br><em>sharp where it counts.</em></h2>
             </div>
-
-            <div class="stack-grid">
-                <article class="stack-primary" data-reveal>
-                    <img src="img/icons/python.svg" alt="" width="64" height="64">
-                    <div>
-                        <h3>Python</h3>
-                        <p>CLI tools, automation scripts, log processing, API services and maintainable backend structure.</p>
-                    </div>
-                </article>
-                <article class="stack-row" data-reveal>
-                    <img src="img/icons/postgresql.svg" alt="" width="48" height="48">
-                    <div>
-                        <h3>SQL and databases</h3>
-                        <p>Query design, performance thinking, relational models, stored procedures and data validation.</p>
-                    </div>
-                </article>
-                <article class="stack-row" data-reveal>
-                    <img src="img/icons/fastapi.svg" alt="" width="48" height="48">
-                    <div>
-                        <h3>Backend APIs</h3>
-                        <p>FastAPI, authentication flows, route organization, validation and service boundaries.</p>
-                    </div>
-                </article>
-                <article class="stack-row" data-reveal>
-                    <img src="img/icons/docker.svg" alt="" width="48" height="48">
-                    <div>
-                        <h3>Delivery and tooling</h3>
-                        <p>Docker, Git, Linux workflows and environment-aware development.</p>
-                    </div>
-                </article>
-            </div>
-
-            <div class="tool-index" aria-label="Additional technologies" data-reveal>
-                <div><img src="img/icons/git.svg" alt="" width="34" height="34"><span>Git</span></div>
-                <div><img src="img/icons/linux.svg" alt="" width="34" height="34"><span>Linux</span></div>
-                <div><img src="img/icons/javascript.svg" alt="" width="34" height="34"><span>JavaScript</span></div>
-                <div><img src="img/icons/r.svg" alt="" width="34" height="34"><span>R</span></div>
-            </div>
-        </section>
-
-        <section id="projects" class="projects shell section">
-            <div class="projects-heading" data-reveal>
-                <p class="eyebrow">Selected work</p>
-                <h2>Tools built around a specific problem.</h2>
-                <a class="text-action" href="https://github.com/mertefekurt?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories <span aria-hidden="true">↗</span></a>
-            </div>
-
-            <div class="project-grid">
-                <article class="project project-featured" data-reveal>
-                    <a class="project-media" href="https://github.com/mertefekurt/link-rot-scanner" target="_blank" rel="noopener noreferrer" aria-label="Open link-rot-scanner on GitHub">
-                        <img src="img/projects/link-rot-scanner.png" alt="Code from the link-rot-scanner project" width="1600" height="1021" loading="lazy">
-                    </a>
-                    <div class="project-body">
-                        <div class="project-meta"><span>Python CLI</span><span>Markdown</span><span>HTTP validation</span></div>
-                        <h3>link-rot-scanner</h3>
-                        <p>Audits local files, Markdown anchors and external URLs across documentation-heavy repositories. It supports concurrent checks, JSON output and CI-friendly exit codes.</p>
-                        <a class="project-link" href="https://github.com/mertefekurt/link-rot-scanner" target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">↗</span></a>
-                    </div>
-                </article>
-
-                <article class="project project-wide" data-reveal>
-                    <a class="project-media" href="https://github.com/mertefekurt/log-latency-profiler" target="_blank" rel="noopener noreferrer" aria-label="Open log-latency-profiler on GitHub">
-                        <img src="img/projects/log-latency-profiler.png" alt="Code from the log-latency-profiler project" width="1512" height="1600" loading="lazy">
-                    </a>
-                    <div class="project-body">
-                        <div class="project-meta"><span>Python CLI</span><span>JSONL</span><span>Observability</span></div>
-                        <h3>log-latency-profiler</h3>
-                        <p>Groups application logs by trace, identifies slow requests and exports useful incident evidence without sending data to an external SaaS platform.</p>
-                        <a class="project-link" href="https://github.com/mertefekurt/log-latency-profiler" target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">↗</span></a>
-                    </div>
-                </article>
-
-                <article class="project project-compact" data-reveal>
-                    <a class="project-media" href="https://github.com/mertefekurt/FAPI" target="_blank" rel="noopener noreferrer" aria-label="Open FAPI on GitHub">
-                        <img src="img/projects/fapi.png" alt="Code from the FAPI backend project" width="1600" height="1315" loading="lazy">
-                    </a>
-                    <div class="project-body">
-                        <div class="project-meta"><span>FastAPI</span><span>JWT</span><span>SQLAlchemy</span></div>
-                        <h3>FAPI</h3>
-                        <p>A compact authentication and role-management backend with registration, protected routes and clear validation boundaries.</p>
-                        <a class="project-link" href="https://github.com/mertefekurt/FAPI" target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">↗</span></a>
-                    </div>
-                </article>
-
-                <article class="project project-compact" data-reveal>
-                    <a class="project-media" href="https://github.com/mertefekurt/PhotoEnchancer" target="_blank" rel="noopener noreferrer" aria-label="Open PhotoEnchancer on GitHub">
-                        <img src="img/projects/photo-enhancer.png" alt="PhotoEnchancer desktop application interface" width="1600" height="1476" loading="lazy">
-                    </a>
-                    <div class="project-body">
-                        <div class="project-meta"><span>Python</span><span>Tkinter</span><span>OpenCV</span></div>
-                        <h3>PhotoEnchancer</h3>
-                        <p>A desktop workflow for batch image enhancement with adjustable brightness, contrast and saturation controls.</p>
-                        <a class="project-link" href="https://github.com/mertefekurt/PhotoEnchancer" target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">↗</span></a>
-                    </div>
-                </article>
-
-                <article class="project project-wide" data-reveal>
-                    <a class="project-media" href="https://mertefekurt.github.io/MIS029-Chocolate-Dashboard/" target="_blank" rel="noopener noreferrer" aria-label="Open the Chocolate Dashboard demo">
-                        <img src="img/projects/chocolate-dashboard.png" alt="Code from the chocolate ratings dashboard" width="968" height="1600" loading="lazy">
-                    </a>
-                    <div class="project-body">
-                        <div class="project-meta"><span>R</span><span>Flexdashboard</span><span>Plotly</span></div>
-                        <h3>Chocolate Dashboard</h3>
-                        <p>An interactive analysis of global chocolate bar ratings, origins, cocoa percentages, ingredients and quality patterns.</p>
-                        <div class="project-actions">
-                            <a class="project-link" href="https://mertefekurt.github.io/MIS029-Chocolate-Dashboard/" target="_blank" rel="noopener noreferrer">Live dashboard <span aria-hidden="true">↗</span></a>
-                            <a class="project-link project-link-muted" href="https://github.com/mertefekurt/MIS029-Chocolate-Dashboard" target="_blank" rel="noopener noreferrer">Source</a>
-                        </div>
-                    </div>
-                </article>
+            <div class="stack-grid" data-reveal>
+                <div class="stack-group">
+                    <h3>Languages &amp; data</h3>
+                    <ul>
+                        <li>Python 3.11+</li>
+                        <li>SQL · PostgreSQL</li>
+                        <li>JavaScript</li>
+                        <li>R</li>
+                    </ul>
+                </div>
+                <div class="stack-group">
+                    <h3>Backend</h3>
+                    <ul>
+                        <li>FastAPI</li>
+                        <li>REST API design</li>
+                        <li>SQLAlchemy</li>
+                        <li>JWT auth flows</li>
+                    </ul>
+                </div>
+                <div class="stack-group">
+                    <h3>Quality &amp; delivery</h3>
+                    <ul>
+                        <li>pytest · ruff</li>
+                        <li>GitHub Actions</li>
+                        <li>Docker</li>
+                        <li>Git · Linux</li>
+                    </ul>
+                </div>
             </div>
         </section>
 
         <section id="experience" class="experience shell section">
             <div class="section-heading" data-reveal>
-                <h2>Experience</h2>
-                <p>Professional database work reinforced a practical approach to automation and operational reliability.</p>
+                <p class="section-label">Experience</p>
+                <h2>Where the habits come from.</h2>
             </div>
-            <article class="experience-entry" data-reveal>
-                <div class="experience-date">
-                    <span>Dec 2024 - May 2025</span>
-                    <span>Istanbul, Turkey</span>
-                </div>
-                <div class="experience-role">
-                    <p>Ekofin.net</p>
-                    <h3>Database Programmer</h3>
-                </div>
-                <div class="experience-details">
-                    <p>Worked across database structure, SQL performance, ETL-style data movement and automation for operational workflows.</p>
-                    <ul>
-                        <li>Designed and maintained SQL table structures.</li>
-                        <li>Improved queries through indexing and optimization.</li>
-                        <li>Automated repeated database operations with Python and stored procedures.</li>
-                        <li>Supported backup, access and data protection practices.</li>
-                    </ul>
-                </div>
-            </article>
+            <div class="timeline">
+                <article class="timeline-entry" data-reveal>
+                    <div class="timeline-meta">
+                        <span class="timeline-date">Dec 2024 — May 2025</span>
+                        <span class="timeline-place">Istanbul, Turkey</span>
+                    </div>
+                    <div class="timeline-body">
+                        <h3>Database Programmer <span>· Ekofin.net</span></h3>
+                        <p>Owned database structure, SQL performance, and automation for operational workflows.</p>
+                        <ul>
+                            <li>Designed and maintained relational table structures.</li>
+                            <li>Cut query times through indexing and optimization.</li>
+                            <li>Automated recurring database operations with Python and stored procedures.</li>
+                            <li>Supported backup, access control, and data-protection practices.</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="timeline-entry" data-reveal>
+                    <div class="timeline-meta">
+                        <span class="timeline-date">Ongoing</span>
+                        <span class="timeline-place">Istanbul, Turkey</span>
+                    </div>
+                    <div class="timeline-body">
+                        <h3>B.Sc. Management Information Systems <span>· undergraduate</span></h3>
+                        <p>Studying where software, data, and organizations meet — while shipping open-source tooling on the side.</p>
+                    </div>
+                </article>
+            </div>
         </section>
 
         <section id="contact" class="contact shell section">
-            <div class="contact-copy" data-reveal>
-                <p class="eyebrow">Contact</p>
-                <h2>Let’s discuss useful software.</h2>
-                <p>I am open to backend, automation and data-focused opportunities.</p>
-            </div>
-            <div class="contact-links" data-reveal>
-                <a href="mailto:mertk.mek@gmail.com">
-                    <img src="img/icons/email.svg" alt="" width="28" height="28">
-                    <span><small>Email</small><strong>mertk.mek@gmail.com</strong></span>
-                    <b aria-hidden="true">↗</b>
-                </a>
-                <a href="https://github.com/mertefekurt" target="_blank" rel="noopener noreferrer">
-                    <img class="theme-icon" src="img/icons/github.svg" alt="" width="28" height="28">
-                    <span><small>GitHub</small><strong>@mertefekurt</strong></span>
-                    <b aria-hidden="true">↗</b>
-                </a>
-                <a href="https://www.linkedin.com/in/mertefekurt" target="_blank" rel="noopener noreferrer">
-                    <img src="img/icons/linkedin.svg" alt="" width="28" height="28">
-                    <span><small>LinkedIn</small><strong>mertefekurt</strong></span>
-                    <b aria-hidden="true">↗</b>
-                </a>
+            <div class="contact-card" data-reveal>
+                <img class="contact-avatar" src="img/photo.jpg" alt="Illustrated portrait of Mert Efe Kurt" width="88" height="88" loading="lazy">
+                <p class="section-label">Contact</p>
+                <h2>Building something that <em>needs to be trusted?</em></h2>
+                <p class="contact-lead">I'm open to backend, tooling, and AI-evaluation work — and always happy to talk about making systems easier to inspect.</p>
+                <div class="contact-actions">
+                    <a class="button button-primary" href="mailto:mertk.mek@gmail.com">mertk.mek@gmail.com<svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11 5m0 0H5.8M11 5v5.2"/></svg></a>
+                    <a class="button button-ghost" href="https://github.com/mertefekurt" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a class="button button-ghost" href="https://www.linkedin.com/in/mertefekurt" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                </div>
             </div>
         </section>
     </main>
 
     <footer class="site-footer shell">
-        <p>© <span data-year></span> Mert Efe Kurt</p>
-        <a href="#home">Back to top <span aria-hidden="true">↑</span></a>
+        <p>© <span data-year>2026</span> Mert Efe Kurt</p>
+        <p class="footer-note">Plain HTML, CSS &amp; JS · no build step · no trackers</p>
+        <a href="#top">Back to top ↑</a>
     </footer>
 
     <script src="js/main.js" defer></script>

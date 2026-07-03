@@ -1,45 +1,40 @@
 # Portfolio
 
-Source for [mertefekurt.me](https://mertefekurt.me), a fast static personal portfolio for Mert Efe Kurt.
+Source for [mertefekurt.me](https://mertefekurt.me) — the personal site of Mert Efe Kurt, a software developer in Istanbul building local-first tools for LLM evaluation, agent reliability, and RAG quality.
 
 ## Overview
 
-- Plain HTML, CSS and JavaScript
+- Plain HTML, CSS, and JavaScript — no build step, no package manager, no trackers
 - Published as a static GitHub Pages site from the repository root
 - Custom domain preserved through `CNAME`
-- No build step or package manager required
-- Self-hosted Geist variable font
-- Local technology icons and real project imagery
-- System-aware light and dark themes
-- SEO metadata, Open Graph tags, favicon, `robots.txt` and `sitemap.xml` included
+- Self-hosted Geist variable font; system monospace for terminal styling
+- Featured projects rendered as hand-styled terminal mockups (no heavy screenshots)
+- System-aware dark and light themes with a manual toggle (persisted in `localStorage`)
+- Reveal-on-scroll and active-section navigation, both respecting `prefers-reduced-motion`
+- SEO metadata, Open Graph tags, JSON-LD Person schema, `robots.txt`, and `sitemap.xml`
 
-## Local Development
+## Local development
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Open:
-
-```text
-http://127.0.0.1:8000
-```
+Then open `http://127.0.0.1:8000`.
 
 ## Structure
 
 ```text
-index.html       Main portfolio page
-css/style.css    Responsive layout and visual system
-js/main.js       Navigation and small UI behavior
-img/photo.jpg    Profile image used in social sharing metadata
-img/icons/       Local technology and social icons
-img/projects/    Project screenshots and code previews
-fonts/           Self-hosted webfont files
+index.html       Single-page portfolio
+css/style.css    Visual system: tokens, terminal component, layout, themes
+js/main.js       Theme toggle, mobile nav, reveal, active-section highlight
+img/photo.jpg    Portrait used in the contact section and social previews
+fonts/           Self-hosted Geist variable webfont
+favicon.svg      Monogram favicon
 CNAME            Custom domain configuration
-robots.txt       Search crawler rules
+robots.txt       Crawler rules
 sitemap.xml      Sitemap for mertefekurt.me
 ```
 
 ## Deployment
 
-The site is designed to stay compatible with GitHub Pages static hosting. Do not remove `CNAME` unless the custom domain changes.
+The site is served by GitHub Pages from the repository root. Do not remove `CNAME` unless the custom domain changes.
