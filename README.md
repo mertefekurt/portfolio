@@ -1,17 +1,12 @@
-# Portfolio
+# mertefekurt.me
+
+Static source for my personal site.
 
 ![Portfolio cover](assets/readme-cover.svg)
 
-Source for [mertefekurt.me](https://mertefekurt.me), my personal site and project index.
+## What this repo is
 
-## What matters here
-
-- Plain HTML, CSS, and JavaScript
-- No build step, package manager, trackers, or framework runtime
-- Static GitHub Pages deployment from the repository root
-- Custom domain preserved through `CNAME`
-- Self-hosted font files and a small theme system
-- SEO metadata, Open Graph tags, JSON-LD, `robots.txt`, and `sitemap.xml`
+No framework, no build step, no trackers. The site is plain HTML, CSS, and JavaScript, published from the repository root with GitHub Pages.
 
 ## Local preview
 
@@ -21,17 +16,15 @@ python3 -m http.server 8000
 
 Open `http://127.0.0.1:8000`.
 
-## Structure
+## File tour
 
 ```text
-index.html       single-page portfolio
-css/style.css    layout, visual tokens, themes
-js/main.js       navigation, theme toggle, scroll behavior
+index.html       page structure and content
+css/style.css    layout, visual tokens, dark/light themes
+js/main.js       navigation, theme toggle, reveal behavior
 img/photo.jpg    portrait and social preview image
-fonts/           self-hosted webfont
-CNAME            custom domain configuration
+fonts/           self-hosted Geist files
+CNAME            custom domain
 ```
 
-## Deployment
-
-The site is served by GitHub Pages from the repository root. Keep `CNAME` unless the custom domain changes.
+Keep `CNAME` unless the domain changes.
