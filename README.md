@@ -1,24 +1,15 @@
-# mertefekurt.me
+# Portfolio
 
-![Portfolio cover](assets/readme-cover.svg)
+The source of my personal site: **[mertefekurt.github.io/portfolio](https://mertefekurt.github.io/portfolio/)**
 
-The source for [mertefekurt.me](https://mertefekurt.me): a small personal site built with plain HTML, CSS, and JavaScript. It has no framework runtime, build step, or trackers.
+Plain HTML, CSS, and JavaScript with light and dark themes. There is no build step and no tracking.
 
-## Local preview
+## Run locally
 
 ```bash
+git clone https://github.com/mertefekurt/portfolio.git
+cd portfolio
 python3 -m http.server 8000
 ```
 
-## File map
-
-```text
-index.html       content and structure
-css/style.css    design tokens, layout, light/dark themes
-js/main.js       navigation, reveal behavior, theme toggle
-img/photo.jpg    portrait and social preview
-fonts/           self-hosted font files
-CNAME            custom domain
-```
-
-[Open the site →](https://mertefekurt.me) · [Open the source →](https://github.com/mertefekurt/portfolio)
+Open http://localhost:8000.
