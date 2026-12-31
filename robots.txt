@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mertefekurt.me/sitemap.xml
+Sitemap: https://mertefekurt.github.io/portfolio/sitemap.xml
